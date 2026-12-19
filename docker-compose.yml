@@ -1,6 +1,6 @@
 services:
   neo4j:
-    image: neo4j:5-community@sha256:11840c0d05d796e092205eea604aec64d447e3f259fb7bde105d0adc14c8dd4f
+    image: neo4j:5-community@sha256:1d8d184679210c332c1ce719bc6b4d17dbed03ee80c419d0c10296fe6ecf3fd5
     container_name: neo4j
     restart: "no"
     ports:
@@ -16,7 +16,7 @@ services:
       start_period: 10s
 
   influxdb:
-    image: influxdb:2.10@sha256:93e3e123c9253a72b57fa67f9bef24ed2705969fee860bbd72623f8750cc87df
+    image: influxdb:2.10@sha256:31744e294887be53884d2f1dc4b933d652c6be0517f3334171ca3be2d945b065
     container_name: influxdb
     restart: "no"
     ports:
@@ -36,7 +36,7 @@ services:
       start_period: 10s
 
   wiremock:
-    image: wiremock/wiremock:3.13.2@sha256:0d4ecb3e4dc8213fd7a4d37d6a78f6e6b553a6d2e15bd51b0999781282ac61b3
+    image: wiremock/wiremock:3.13.3@sha256:69813a9bda7dc3b9761d009a93bc7ea1cd716d148eb0616572faba9b6cc079a3
     container_name: wiremock
     restart: "no"
     ports:
