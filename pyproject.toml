@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "dtaas-tutorial-tfl"
-version = "0.1.39"
+version = "0.1.40"
 description = "DTaaS Tutorial using Transport for London API"
 authors = []
 readme = "README.md"
@@ -14,7 +14,7 @@ influxdb-client = "^1.50.0"
 paho-mqtt = "^2.2.0"
 fastapi = "^0.168.5"
 uvicorn = {version = "^0.58.0", extras = ["standard"]}
-python-dotenv = "^1.2.4"
+python-dotenv = "^1.2.5"
 
 [build-system]
 requires = ["poetry-core"]
